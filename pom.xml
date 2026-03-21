@@ -12,7 +12,7 @@
 	<artifactId>bookmytravel</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>bookmytravel</name>
-    <packaging>jar</packaging>
+    <packaging>war</packaging>
 	<description/>
 	<url/>
 	<licenses>
